@@ -1,0 +1,97 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sawriya Seth Adventure & Tour</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800">  <header class="bg-black text-white py-5 sticky top-0 z-50 shadow-lg">
+    <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+      <div class="flex items-center gap-4">
+        <img src="https://i.imgur.com/zYIlgBl.jpeg" class="w-14 h-14 rounded-full border-2 border-white" />
+        <div>
+          <h1 class="text-2xl md:text-3xl font-bold">Sawriya Seth Adventure & Tour</h1>
+          <p class="text-sm text-gray-300">Explore India With Amazing Tour Packages</p>
+        </div>
+      </div><a href="https://wa.me/919977482804" target="_blank" class="bg-green-500 px-5 py-2 rounded-xl font-bold hover:bg-green-600 transition-all">
+    WhatsApp
+  </a>
+</div>
+
+  </header>  <section class="relative h-[85vh] bg-cover bg-center flex items-center justify-center"
+    style="background-image:url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?q=80&w=1600&auto=format&fit=crop')"><div class="absolute inset-0 bg-black/60"></div>
+
+<div class="relative z-10 text-center text-white px-4">
+  <h2 class="text-5xl md:text-6xl font-bold mb-4">Discover India With Premium Tour Packages</h2>
+  <p class="text-lg md:text-2xl max-w-3xl mx-auto mb-6 text-gray-200">
+    Kashmir, Rajasthan and Kerala tour packages with luxury stays, sightseeing and unforgettable travel experiences.
+  </p>
+
+  <a href="https://wa.me/919977482804" target="_blank" class="bg-yellow-500 text-black px-8 py-4 rounded-2xl font-bold hover:bg-yellow-400 transition-all">
+    Book Now
+  </a>
+</div>
+
+  </section>  <section class="py-16 px-6 max-w-7xl mx-auto">
+    <div class="text-center mb-12">
+      <h3 class="text-4xl font-bold mb-3">Popular Tour Packages</h3>
+      <p class="text-gray-600 text-lg">Best selling travel packages with premium stays and sightseeing.</p>
+    </div><div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+  <div class="bg-white rounded-3xl overflow-hidden shadow-xl">
+    <img src="https://images.unsplash.com/photo-1595815771614-ade9d652a65d?q=80&w=1200&auto=format&fit=crop" class="h-72 w-full object-cover" />
+    <div class="p-6">
+      <h4 class="text-2xl font-bold mb-2">Kashmir Group Tour</h4>
+      <p class="text-gray-500 mb-3">Srinagar • Gulmarg • Sonmarg • Pahalgam</p>
+      <p class="mb-4">Indore to Indore Train Ticket, Hotel Stay, Sightseeing, Breakfast & Dinner Included.</p>
+      <p class="text-green-600 font-bold text-2xl">₹13,500 / Person</p>
+      <p class="text-gray-500 mb-4">₹30,000 / Couple</p>
+      <a href="https://wa.me/919977482804" target="_blank" class="bg-black text-white px-5 py-3 rounded-xl inline-block">Enquire Now</a>
+    </div>
+  </div>
+
+  <div class="bg-white rounded-3xl overflow-hidden shadow-xl">
+    <img src="https://images.unsplash.com/photo-1477587458883-47145ed94245?q=80&w=1200&auto=format&fit=crop" class="h-72 w-full object-cover" />
+    <div class="p-6">
+      <h4 class="text-2xl font-bold mb-2">Rajasthan Tour</h4>
+      <p class="text-gray-500 mb-3">Udaipur • Jodhpur • Jaisalmer • Pushkar</p>
+      <p class="mb-4">Camel Safari, Jeep Safari, Luxury Tent Stay & Cultural Night Included.</p>
+      <p class="text-green-600 font-bold text-2xl">₹13,500 / Person</p>
+      <p class="text-gray-500 mb-4">₹32,000 / Couple</p>
+      <a href="https://wa.me/919977482804" target="_blank" class="bg-black text-white px-5 py-3 rounded-xl inline-block">Enquire Now</a>
+    </div>
+  </div>
+
+  <div class="bg-white rounded-3xl overflow-hidden shadow-xl">
+    <img src="https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?q=80&w=1200&auto=format&fit=crop" class="h-72 w-full object-cover" />
+    <div class="p-6">
+      <h4 class="text-2xl font-bold mb-2">Kerala Tour Package</h4>
+      <p class="text-gray-500 mb-3">Cochin • Munnar • Thekkady • Alleppey • Trivandrum</p>
+      <p class="mb-4">Houseboat Stay, Tea Gardens, Hotel Stay & Sightseeing Included. Minimum 6 Members Required.</p>
+      <p class="text-green-600 font-bold text-2xl">₹15,000 / Person</p>
+      <p class="text-gray-500 mb-4">₹34,500 / Couple</p>
+      <a href="https://wa.me/919977482804" target="_blank" class="bg-black text-white px-5 py-3 rounded-xl inline-block">Enquire Now</a>
+    </div>
+  </div>
+
+</div>
+
+  </section>  <section class="py-16 px-6 bg-white">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center mb-12">
+        <h3 class="text-4xl font-bold mb-3">Travel Gallery</h3>
+        <p class="text-gray-600 text-lg">Beautiful moments from Kashmir, Rajasthan & Kerala.</p>
+      </div><div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+    <img src="https://images.unsplash.com/photo-1626621341517-bbf3d9990a23?q=80&w=1200&auto=format&fit=crop" class="rounded-3xl h-72 w-full object-cover shadow-xl" />
+    <img src="https://images.unsplash.com/photo-1512632578888-169bbbc64f33?q=80&w=1200&auto=format&fit=crop" class="rounded-3xl h-72 w-full object-cover shadow-xl" />
+    <img src="https://images.unsplash.com/photo-1583417319070-4a69db38a482?q=80&w=1200&auto=format&fit=crop" class="rounded-3xl h-72 w-full object-cover shadow-xl" />
+  </div>
+</div>
+
+  </section><a href="https://wa.me/919977482804" target="_blank"
+class="fixed bottom-6 right-6 bg-green-500 text-white px-6 py-4 rounded-full shadow-2xl font-bold"> WhatsApp </a>
+
+  <footer class="bg-black text-gray-300 py-6 text-center mt-10">
+    <p>© 2026 Sawriya Seth Adventure & Tour • Contact: +91 9977482804</p>
+  </footer></body>
+</html>
